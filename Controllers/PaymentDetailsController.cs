@@ -16,6 +16,7 @@ namespace Payment.Controllers
     {
         private readonly PaymentDetailContext _context;
 
+        // Constructor
         public PaymentDetailsController(PaymentDetailContext context)
         {
             _context = context;
